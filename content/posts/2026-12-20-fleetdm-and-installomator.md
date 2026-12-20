@@ -14,7 +14,7 @@ https://fleetdm.com/guides/preventing-mistakes-with-gitops
 
 ### Third-party software updates
 
-FleetDM certainly [<u>*does have patching for third-party apps*</u>](https://fleetdm.com/software-management) ([FMA or Fleet-maintained apps](https://fleetdm.com/software-catalog)), but - if nothing else - as a personal pursuit of interest, I wanted to explore implementing the (also phenomenall) [Installomator](https://github.com/Installomator/Installomator) (seehttps://github.com/Installomator/Installomator/wiki/Motivation-and-Background), which downloads updates directly from the vendor (Google, Firefox, etc.), verifies the download is signed and notarized (fail if not), and compares the Developer Team ID with expected value (fail if no match).
+FleetDM certainly [<u>*does have patching for third-party apps*</u>](https://fleetdm.com/software-management) ([FMA or Fleet-maintained apps](https://fleetdm.com/software-catalog)), but - if nothing else - as a personal pursuit of interest, I wanted to explore implementing the (also phenomenall) [Installomator](https://github.com/Installomator/Installomator) (see https://github.com/Installomator/Installomator/wiki/Motivation-and-Background), which downloads updates directly from the vendor (Google, Firefox, etc.), verifies the download is signed and notarized (fail if not), and compares the Developer Team ID with expected value (fail if no match).
 
 #### Getting this working
 
