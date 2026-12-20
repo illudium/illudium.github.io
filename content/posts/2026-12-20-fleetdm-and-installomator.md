@@ -19,7 +19,7 @@ FleetDM certainly [<u>*does have patching for third-party apps*</u>](https://fle
 #### Getting this working
 
 You'll want a policy to check for and install Installomator if it's missing.
-The lovely part of FleetDM policies is they leverage the much-beloved [osquery](https://osquery.io) (see also https://github.com/osquery/osquery)
+An welcome and powerful part of FleetDM policies is they leverage the much-beloved [osquery](https://osquery.io) (see also https://github.com/osquery/osquery)
 
 *<u>Example query for a FleetDM policy</u>*
 
