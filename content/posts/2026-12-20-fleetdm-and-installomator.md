@@ -37,7 +37,7 @@ AND EXISTS (
 );```
 ```
 
-And set the Policy's automation to run your script to install Installomator.
+Next, set the Policy's automation to run your script to install Installomator.
 I recommend pulling the [sha256 signature](https://github.com/Installomator/Installomator/releases/tag/v10.10#:~:text=npssantafull.sh%20%2D%3E-,npssanta.sh,-Assets) for your (pinned, please) version of Installomator
 
 #### Updating Chrome with Installomator
