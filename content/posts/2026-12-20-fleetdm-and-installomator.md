@@ -21,7 +21,7 @@ FleetDM certainly [<u>*does have patching for third-party apps*</u>](https://fle
 You'll want a policy to check for and install Installomator if it's missing.
 A welcome and powerful part of FleetDM policies is they leverage the much-beloved [osquery](https://osquery.io) (see also https://github.com/osquery/osquery)
 
-An important note about this query ! It's based on either Installomator to install Google Chrome, or an existing Pkg-based installation, as it leverages macOS' package receipts information for the installed version.
+An important note about this query ! It's based on the supplied Pkg installer for installation, as it leverages macOS' package receipts information for the installed version. It also verifies that the installed binary also (still) matches our desired version (in the second portion of the query)
 
 *<u>Example query for a FleetDM policy</u>*
 
