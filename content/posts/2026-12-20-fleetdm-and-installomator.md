@@ -19,7 +19,9 @@ FleetDM certainly [<u>*does have patching for third-party apps*</u>](https://fle
 #### Getting this working
 
 You'll want a policy to check for and install Installomator if it's missing.
-An welcome and powerful part of FleetDM policies is they leverage the much-beloved [osquery](https://osquery.io) (see also https://github.com/osquery/osquery)
+A welcome and powerful part of FleetDM policies is they leverage the much-beloved [osquery](https://osquery.io) (see also https://github.com/osquery/osquery)
+
+An important note about this query ! It's based on either Installomator to install Google Chrome, or an existing Pkg-based installation, as it leverages macOS' package receipts information for the installed version.
 
 *<u>Example query for a FleetDM policy</u>*
 
@@ -109,5 +111,12 @@ log "Chrome version after run: ${installed_after} (Installomator exit code ${rc}
 exit $rc
 ````
 
+
+
+What about the Gitops aspect ?
+
+There are many pieces involved in getting that setup, have a read of
+https://fleetdm.com/docs/configuration/yaml-files#run-script
+And https://github.com/fleetdm/fleet/blob/main/cmd/fleetctl/fleetctl/templates/new/README.md
 
 *Posted December 20, 2026 by David Haines*
